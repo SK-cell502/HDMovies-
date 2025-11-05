@@ -1,0 +1,39 @@
+/* styles.css — HDMovies demo theme */
+:root{
+  --bg:#071126;
+  --card:#081728;
+  --muted:#98a6b6;
+  --accent:#ff6b6b;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,#041021 0%,#071126 100%);color:#e8f0fb;-webkit-font-smoothing:antialiased}
+.site-header{display:flex;align-items:center;gap:14px;padding:14px 20px;background:rgba(255,255,255,0.02);backdrop-filter:blur(6px);position:sticky;top:0;z-index:50}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:48px;height:48px;border-radius:8px;object-fit:cover}
+.site-title{font-weight:700;font-size:20px;letter-spacing:0.4px}
+.search{flex:1;max-width:560px}
+.search input{width:100%;padding:10px 14px;border-radius:10px;border:0;background:#052033;color:var(--muted)}
+.nav{display:flex;gap:8px}
+.nav-link{padding:8px 10px;border-radius:8px;color:var(--muted);font-size:14px}
+.container{max-width:1200px;margin:18px auto;padding:0 16px}
+.hero{height:320px;margin-bottom:18px}
+.swiper{height:100%;border-radius:12px;overflow:hidden}
+.swiper-slide{background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:18px}
+.slide-info{background:linear-gradient(180deg,transparent,rgba(2,6,23,0.85));padding:12px;border-radius:8px}
+.categories{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.cat{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px 12px;border-radius:999px;color:var(--muted);cursor:pointer}
+.movies{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(2,6,23,0.7);transition:transform .18s;display:flex;flex-direction:column}
+.card img{width:100%;height:300px;object-fit:cover;display:block}
+.card-info{padding:10px 12px}
+.card h3{margin:0 0 6px 0;font-size:16px}
+.meta{color:var(--muted);font-size:13px;margin:0 0 8px 0}
+.desc{color:var(--muted);font-size:13px;margin:0}
+.card:hover{transform:translateY(-6px)}
+.site-footer{text-align:center;padding:18px;color:var(--muted);font-size:13px;margin-top:22px}
+@media (max-width:640px){
+  .hero{height:220px}
+  .card img{height:220px}
+  .site-title{font-size:18px}
+  .nav{display:none}
+}

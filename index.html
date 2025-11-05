@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HDMovies — Home</title>
+  <meta name="description" content="HDMovies — A clean responsive movie listing demo theme." />
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/swiper@9/swiper-bundle.min.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/logo.png" alt="logo" class="logo">
+      <div class="site-title">HDMovies</div>
+    </div>
+    <div class="search">
+      <input id="searchInput" placeholder="Search movies, genres or years..." />
+    </div>
+    <nav class="nav">
+      <a href="#" class="nav-link">Home</a>
+      <a href="#" class="nav-link">Latest</a>
+      <a href="#" class="nav-link">Genres</a>
+      <a href="#" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Slider -->
+    <section class="hero">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide" style="background-image:url('assets/poster1.jpg')">
+            <div class="slide-info"><h2>Featured Movie One (2025)</h2></div>
+          </div>
+          <div class="swiper-slide" style="background-image:url('assets/poster2.jpg')">
+            <div class="slide-info"><h2>Featured Movie Two (2024)</h2></div>
+          </div>
+          <div class="swiper-slide" style="background-image:url('assets/poster3.jpg')">
+            <div class="slide-info"><h2>Featured Movie Three (2023)</h2></div>
+          </div>
+        </div>
+        <!-- pagination & nav -->
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+      <button class="cat">All</button>
+      <button class="cat">Action</button>
+      <button class="cat">Drama</button>
+      <button class="cat">Comedy</button>
+      <button class="cat">Horror</button>
+      <button class="cat">Sci-Fi</button>
+    </section>
+
+    <!-- Movie grid -->
+    <section class="movies" id="moviesGrid">
+      <!-- repeating cards -->
+      <article class="card" data-title="Example Movie One 2025 Action">
+        <img src="assets/poster1.jpg" alt="poster">
+        <div class="card-info">
+          <h3>Example Movie One</h3>
+          <p class="meta">2025 · Action · Rating: 7.2</p>
+          <p class="desc">A short sample description for Example Movie One. Use this space for synopsis.</p>
+        </div>
+      </article>
+
+      <article class="card" data-title="Example Movie Two 2024 Drama">
+        <img src="assets/poster2.jpg" alt="poster">
+        <div class="card-info">
+          <h3>Example Movie Two</h3>
+          <p class="meta">2024 · Drama · Rating: 6.9</p>
+          <p class="desc">A short sample description for Example Movie Two. Use this space for synopsis.</p>
+        </div>
+      </article>
+
+      <article class="card" data-title="Horror Night 2021 Horror">
+        <img src="assets/poster3.jpg" alt="poster">
+        <div class="card-info">
+          <h3>Horror Night</h3>
+          <p class="meta">2021 · Horror · Rating: 5.9</p>
+          <p class="desc">A short sample description for Horror Night. Use this space for synopsis.</p>
+        </div>
+      </article>
+
+      <!-- duplicates to show grid -->
+      <article class="card" data-title="Example Movie One 2025 Action">
+        <img src="assets/poster1.jpg" alt="poster">
+        <div class="card-info">
+          <h3>Example Movie One</h3>
+          <p class="meta">2025 · Action · Rating: 7.2</p>
+          <p class="desc">A short sample description for Example Movie One. Use this space for synopsis.</p>
+        </div>
+      </article>
+
+      <article class="card" data-title="Example Movie Two 2024 Drama">
+        <img src="assets/poster2.jpg" alt="poster">
+        <div class="card-info">
+          <h3>Example Movie Two</h3>
+          <p class="meta">2024 · Drama · Rating: 6.9</p>
+          <p class="desc">A short sample description for Example Movie Two. Use this space for synopsis.</p>
+        </div>
+      </article>
+
+      <article class="card" data-title="Horror Night 2021 Horror">
+        <img src="assets/poster3.jpg" alt="poster">
+        <div class="card-info">
+          <h3>Horror Night</h3>
+          <p class="meta">2021 · Horror · Rating: 5.9</p>
+          <p class="desc">A short sample description for Horror Night. Use this space for synopsis.</p>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© HDMovies • Static demo theme. Do not host illegal content.</div>
+  </footer>
+
+  <script src="https://unpkg.com/swiper@9/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
